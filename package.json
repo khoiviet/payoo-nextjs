@@ -1,0 +1,56 @@
+{
+  "name": "payoo-nextjs",
+  "version": "0.1.0",
+  "description": "Unofficial Payoo Payment Gateway v2 client for Next.js (App Router) and Node.js. TypeScript, zero dependencies.",
+  "keywords": [
+    "payoo",
+    "nextjs",
+    "next.js",
+    "payment",
+    "payment-gateway",
+    "vietnam",
+    "vnd",
+    "ipn",
+    "typescript"
+  ],
+  "homepage": "https://github.com/khoiviet/payoo-nextjs#readme",
+  "bugs": "https://github.com/khoiviet/payoo-nextjs/issues",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/khoiviet/payoo-nextjs.git"
+  },
+  "license": "MIT",
+  "author": "khoiviet.net",
+  "type": "module",
+  "sideEffects": false,
+  "engines": {
+    "node": ">=18.17"
+  },
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    },
+    "./next": {
+      "types": "./dist/next.d.ts",
+      "default": "./dist/next.js"
+    },
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.build.json",
+    "pretest": "npm run build",
+    "test": "node --test \"test/**/*.test.ts\"",
+    "typecheck": "tsc --noEmit && tsc --noEmit -p examples",
+    "prepare": "npm run build"
+  },
+  "devDependencies": {
+    "@types/node": "26.6.11",
+    "typescript": "7.0.2"
+  }
+}
